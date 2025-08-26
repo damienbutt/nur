@@ -9,10 +9,10 @@ system ? builtins.currentSystem
 }:
 let
   shaMap = {
-    x86_64-linux = "1r70hh59sqqz2gsl3n81y4sdiisjy1fw8zni6f9ilm70ixj3m78k";
-    aarch64-linux = "1lriwnzx9jz9wn9srwfqm7kccxpadwadzrsqzzvzypmffng0p5dx";
-    x86_64-darwin = "1shqf505mpra9i56zbg1hp8qy433qvgxjacwf3aplccyjm1xn42x";
-    aarch64-darwin = "001r3s43ahi5wwpwy17cs7x9lwg8arsa17qiy6qdf258ww9r9m6j";
+    x86_64-linux = "0sl7h971qwiq24j7qgdsxs1286jhz1apy6r20f93gkpr244djzjv";
+    aarch64-linux = "0z823f15jzg3axfz1j266n0nfi3nsmrg022fxvkjx9an2k3brjbf";
+    x86_64-darwin = "10fxgsdhjyzrkmcrmhfp7q0vln5ghk3is9drg1j0fb4zhf0fa5fc";
+    aarch64-darwin = "05nbjn1g4cjj6w6z5q0glx0pjhmi5inx9vhc101wrg0c7jifxynr";
   };
 
   urlMap = {
