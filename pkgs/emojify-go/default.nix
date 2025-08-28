@@ -9,22 +9,22 @@ system ? builtins.currentSystem
 }:
 let
   shaMap = {
-    x86_64-linux = "0sl7h971qwiq24j7qgdsxs1286jhz1apy6r20f93gkpr244djzjv";
-    aarch64-linux = "0z823f15jzg3axfz1j266n0nfi3nsmrg022fxvkjx9an2k3brjbf";
-    x86_64-darwin = "10fxgsdhjyzrkmcrmhfp7q0vln5ghk3is9drg1j0fb4zhf0fa5fc";
-    aarch64-darwin = "05nbjn1g4cjj6w6z5q0glx0pjhmi5inx9vhc101wrg0c7jifxynr";
+    x86_64-linux = "1dschwwfdzhayzx1wh8f00sq8iix1vk9wy21dilm40h38c1jf6fd";
+    aarch64-linux = "1f29kb6w9ans6zlj7sqnql9x6l20z0ix5i2agpjn5wmvarap8lak";
+    x86_64-darwin = "08rkqh0s8c314jni3knx1ya0qzmbpqq3nygcabzy7gcqn1sj05j3";
+    aarch64-darwin = "1ckramnr2j17q4aw6simafkj6qnq15lq8fbpvsx3kb7cdj1azv86";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.0/emojify-go_1.0.0_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.0/emojify-go_1.0.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.0/emojify-go_1.0.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.0/emojify-go_1.0.0_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.1/emojify-go_1.0.1_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.1/emojify-go_1.0.1_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.1/emojify-go_1.0.1_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/damienbutt/emojify-go/releases/download/v1.0.1/emojify-go_1.0.1_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "emojify-go";
-  version = "1.0.0";
+  version = "1.0.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
